@@ -1,0 +1,173 @@
+/* =============================================
+   MEDIA QUERIES — DESKTOP FIRST
+   sm: max-width 767px  |  md: max-width 991px
+   ============================================= */
+
+/* ---- MD: ≤991px (tablets 768px–991px) ---- */
+@media (max-width: 991px) {
+
+    /* Hero section padding */
+    .hero-section {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    /* Left side — center everything */
+    .hero-section .container .row .left-side {
+        padding-right: 0 !important;
+        text-align: center;
+        margin-bottom: 56px;
+    }
+
+    /* Badge centered */
+    .hero-section .container .row .left-side .text-container .transforming-digital-experiences-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Title */
+    .hero-section .container .row .left-side .text-container .hero-title {
+        font-size: 2.75rem;
+        max-width: 100%;
+    }
+
+    /* Description */
+    .hero-section .container .row .left-side .text-container .hero-text {
+        font-size: 1.0625rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Buttons centered, side by side */
+    .hero-section .container .row .left-side .btn-container {
+        justify-content: center;
+    }
+
+    /* Stats centered */
+    .hero-section .container .row .left-side .info-container {
+        justify-content: center;
+    }
+
+    /* Right side — center the image */
+    .hero-section .container .row .right-side {
+        display: flex;
+        justify-content: center;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .hero-img-wrapper {
+        max-width: 420px;
+        width: 100%;
+    }
+
+    /* Shadow box stays behind image */
+    .hero-section .container .row .right-side .shadow-box {
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        transform: rotate(3deg);
+    }
+
+    /* Floating icons — pull them in so they don't overflow */
+    .hero-section .container .row .right-side .code-icon {
+        width: 72px;
+        height: 72px;
+        font-size: 20px;
+        top: -16px;
+        right: -16px;
+        border-radius: 14px;
+    }
+
+    .hero-section .container .row .right-side .phone-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 16px;
+        bottom: -16px;
+        left: -16px;
+        border-radius: 10px;
+    }
+}
+
+/* ---- SM: ≤767px (mobile 576px–767px and below) ---- */
+@media (max-width: 767px) {
+
+    /* Hero section padding */
+    .hero-section {
+        padding-top: 64px;
+        padding-bottom: 64px;
+    }
+
+    /* Left side margin below text */
+    .hero-section .container .row .left-side {
+        margin-bottom: 48px;
+    }
+
+    /* Title */
+    .hero-section .container .row .left-side .text-container .hero-title {
+        font-size: 2.25rem;
+    }
+
+    /* Description */
+    .hero-section .container .row .left-side .text-container .hero-text {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+
+    /* Buttons — stack vertically, full width */
+    .hero-section .container .row .left-side .btn-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px !important;
+    }
+
+    .hero-section .container .row .left-side .btn-container .start-your-project-btn,
+    .hero-section .container .row .left-side .btn-container .watch-demo-btn {
+        width: 100%;
+        max-width: 320px;
+        padding: 14px 24px;
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Stats */
+    .hero-section .container .row .left-side .info-container .wrapper {
+        margin-right: 20px;
+    }
+
+    .hero-section .container .row .left-side .info-container .wrapper .info-num {
+        font-size: 1.375rem;
+    }
+
+    .hero-section .container .row .left-side .info-container .wrapper .info-text {
+        font-size: 0.8125rem;
+    }
+
+    /* Image */
+    .hero-img-wrapper {
+        max-width: 320px;
+    }
+
+    /* Floating icons */
+    .hero-section .container .row .right-side .code-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 16px;
+        top: -12px;
+        right: -12px;
+        border-radius: 12px;
+    }
+
+    .hero-section .container .row .right-side .phone-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 13px;
+        bottom: -12px;
+        left: -12px;
+        border-radius: 9px;
+    }
+}
